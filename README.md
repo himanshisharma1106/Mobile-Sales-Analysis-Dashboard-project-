@@ -47,24 +47,16 @@ Author
 
 Data Analyst Fresher
 
-
-
 Dashboard Screenshots
 
 This project includes the following Power BI dashboard reports:
+## Dashboard Screenshots
 
-1. Mobile Sales Dashboard
+### 1. Mobile Sales Dashboard
+![Mobile Sales Dashboard](./Dashboard.png)
 
-"Mobile Sales Dashboard" (Dashboard.png)
+### 2. MTD Report
+![MTD Report](./MTD_Report.png)
 
-2. Month-to-Date (MTD) Report
-
-"MTD Report" (MTD_Report.png)
-
-3. Same Period Last Year Report
-
-"Same Period Last Year" (Same Period Last Year.png)
-
-Conclusion
-
-This project helped in understanding mobile sales performance, analyzing customer behavior, and creating interactive business insights using Power BI.
+### 3. Same Period Last Year
+![Same Period Last Year](./Same%20Period%20Last%20Year.png)
