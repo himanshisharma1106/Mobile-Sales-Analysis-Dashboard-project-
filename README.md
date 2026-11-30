@@ -88,45 +88,54 @@ Data Analysis & Visualization
 Meaningful Weather Insights
 
 
-## **📸 Dashboard Screenshots**
+## 📸 Dashboard Screenshots
 
 ### 1. Mobile Sales Dashboard
-Overview: This dashboard provides a comprehensive overview of mobile sales performance. It helps analyze total sales, quantity sold, transactions, average selling price, brand performance, and customer preferences through interactive Power BI visualizations.
+
+Overview: This dashboard provides a comprehensive overview of mobile sales performance.
+
 Key Highlights:
-Overall sales performance
-Brand-wise sales analysis
-City-wise sales distribution
-Payment method analysis
-Customer ratings
+- Overall sales performance
+- Brand-wise sales analysis
+- City-wise sales distribution
+- Payment method analysis
+- Customer ratings
+
 ![Mobile Sales Dashboard](./Dashboard.png)
 
+
 ### 2. MTD Report
-Overview: The MTD Report focuses on analyzing mobile sales performance from the beginning of the current month up to the selected date. It helps monitor monthly sales progress and understand current business performance.
+
+Overview: The MTD Report focuses on analyzing mobile sales performance from the current month.
+
 Key Highlights:
-Month-to-date sales performance
-Monthly sales trends
-Sales quantity analysis
-Performance monitoring
+- Month-to-date sales performance
+- Monthly sales trends
+- Sales quantity analysis
+- Performance monitoring
+
 ![MTD Report](./MTD_Report.png)
 
+
 ### 3. Same Period Last Year
-Overview: This report helps compare current sales performance with the corresponding period of the previous year. It provides insights into changes in sales performance over time.
+
+Overview: This report helps compare current sales performance with the corresponding period of the previous year.
+
 Key Highlights:
-Year-over-year sales comparison
-Sales growth analysis
-Previous year performance
-Business trend analysis
+- Year-over-year sales comparison
+- Sales performance comparison
+- Growth analysis
+
 ![Same Period Last Year](./Same%20Period%20Last%20Year.png)
 
-### **4. Wait Time Average**
 
-1. Wait Time Average
+### 4. Wait Time Average
 
-Overview:
- This dashboard provides an analysis of average waiting time, helping to understand waiting-time patterns and overall service performance through clear and interactive visualizations.
+Overview: This report provides an analysis of average waiting time and helps understand waiting-time patterns.
+
+Key Highlights:
+- Average waiting time analysis
+- Waiting-time trends
+- Performance monitoring
 
 ![Wait Time Average](./Wait_Time_Average.png)
-
-
-Conclusion
-This project demonstrates practical skills in data cleaning, data analysis, DAX calculations, and interactive dashboard development using Microsoft Power BI.
