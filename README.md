@@ -87,8 +87,14 @@ Data Analysis & Visualization
         ↓
 Meaningful Weather Insights
 
+## 👩‍💻 Author
 
-## 📸 Dashboard Screenshots
+**Himanshi Sharma**
+
+**Data Analyst Fresher**
+
+
+## **📸 Dashboard Screenshots**
 
 ### 1. Mobile Sales Dashboard
 
@@ -127,15 +133,3 @@ Key Highlights:
 - Growth analysis
 
 ![Same Period Last Year](./Same%20Period%20Last%20Year.png)
-
-
-### 4. Wait Time Average
-
-Overview: This report provides an analysis of average waiting time and helps understand waiting-time patterns.
-
-Key Highlights:
-- Average waiting time analysis
-- Waiting-time trends
-- Performance monitoring
-
-![Wait Time Average](./Wait_Time_Average.png)
