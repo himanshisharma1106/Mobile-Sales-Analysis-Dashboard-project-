@@ -68,24 +68,7 @@ The dashboard helps analyze:
 
 To clean, analyze, and visualize weather data and convert raw data into meaningful insights through an interactive **Power BI dashboard**.
 
-## 🔄 Data Analytics Workflow
 
-```text
-Raw Weather Dataset
-        ↓
-Data Cleaning using Excel
-        ↓
-Data Preparation
-        ↓
-Data Transformation using Power Query
-        ↓
-Power BI
-        ↓
-Dashboard Development
-        ↓
-Data Analysis & Visualization
-        ↓
-Meaningful Weather Insights
 
 ## 👩‍💻 Author
 
