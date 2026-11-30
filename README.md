@@ -1,10 +1,13 @@
-📊 Weather Data Analyst Dashboard
 
-📌 Project Overview
+# 📊 Weather Data Analyst Dashboard
 
-This project is an interactive Weather Data Analyst Dashboard developed using Microsoft Excel and Microsoft Power BI. It focuses on cleaning, preparing, analyzing, and visualizing weather data to identify meaningful trends and insights.
+## 📌 Project Overview
 
-🛠️ Tools & Technologies
+This project is an interactive **Weather Data Analyst Dashboard** developed using **Microsoft Excel and Microsoft Power BI**.
+
+It provides meaningful insights into weather data through data cleaning, data preparation, transformation, analysis, and interactive visualizations.
+
+## 🛠️ Tools & Technologies
 
 - Microsoft Excel
 - Microsoft Power BI
@@ -12,7 +15,7 @@ This project is an interactive Weather Data Analyst Dashboard developed using Mi
 - Data Visualization
 - Data Analysis
 
-📊 Dashboard Features
+## 📊 Dashboard Features
 
 - Average Temperature Analysis
 - Maximum Temperature Analysis
@@ -28,45 +31,46 @@ This project is an interactive Weather Data Analyst Dashboard developed using Mi
 - Wind Speed Analysis
 - Humidity Analysis
 - Year-Wise Filtering
-- Interactive Dashboard Visualizations
+- Interactive Charts and KPI Cards
 
-🧹 Data Cleaning
+## 🧹 Data Cleaning
 
-- Identified and handled missing and blank values.
-- Checked and removed duplicate records where required.
+- Removed duplicate records where required.
+- Handled missing and blank values.
 - Corrected inconsistent data formats.
 - Formatted date and numerical columns.
 - Organized and structured the weather dataset.
-- Prepared the cleaned data for analysis and visualization.
+- Prepared the data for analysis and visualization.
 
-🔄 Data Preparation & Transformation
+## 🔄 Data Preparation & Transformation
 
-The cleaned dataset was prepared for Power BI using Power Query.
+The cleaned dataset was prepared for Power BI using **Power Query**.
 
 - Reviewed column names and data types.
 - Checked date and numerical formats.
-- Organized weather-related fields.
+- Organized weather-related columns.
 - Transformed the dataset for dashboard development.
 
-📈 Key Analysis
+## 📈 Key Analysis
 
-The dashboard provides insights into:
+The dashboard helps analyze:
 
 - Temperature trends and variations.
 - Humidity patterns.
-- Wind speed analysis.
+- Wind speed.
 - Visibility conditions.
-- Atmospheric pressure trends.
-- Precipitation patterns.
-- Weather conditions over time.
-- Year-wise weather analysis.
+- Atmospheric pressure.
+- Precipitation.
+- Weather conditions.
+- Year-wise weather trends.
 
-🎯 Project Objective
+## 🎯 Project Objective
 
-To clean, analyze, and visualize weather data and convert raw data into meaningful insights through an interactive Power BI dashboard.
+To clean, analyze, and visualize weather data and convert raw data into meaningful insights through an interactive **Power BI dashboard**.
 
-🔄 Data Analytics Workflow
+## 🔄 Data Analytics Workflow
 
+```text
 Raw Weather Dataset
         ↓
 Data Cleaning using Excel
@@ -82,44 +86,6 @@ Dashboard Development
 Data Analysis & Visualization
         ↓
 Meaningful Weather Insights
-
-🖼️ Dashboard Preview
-
-<img src="./Dashboard.png" alt="Weather Data Analyst Dashboard" width="100%">📂 Project Files
-
-- Dashboard.png – Dashboard screenshot
-- Weather Analysis Dashboard.pbix – Power BI dashboard file
-- README.md – Project documentation
-
-📚 Key Skills
-
-- Data Cleaning
-- Data Analysis
-- Data Visualization
-- Power Query
-- Microsoft Excel
-- Microsoft Power BI
-- Dashboard Development
-- KPI Analysis
-- Data Transformation
-
-🚀 Future Improvements
-
-- Add monthly and seasonal weather analysis.
-- Add more interactive filters.
-- Add additional weather KPIs.
-- Improve dashboard design and user experience.
-- Add automated data refresh.
-
-👩‍💻 Author
-
-Himanshi Sharma
-
-Data Analyst Fresher
-
-⭐ Project Highlights
-
-This project demonstrates practical experience in the complete data analytics workflow, from data cleaning and transformation to interactive dashboard development and visualization.
 ## Dashboard Screenshots
 
 ### 1. Mobile Sales Dashboard
