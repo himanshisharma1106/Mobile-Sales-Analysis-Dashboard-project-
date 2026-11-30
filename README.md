@@ -86,7 +86,9 @@ Dashboard Development
 Data Analysis & Visualization
         ↓
 Meaningful Weather Insights
-## Dashboard Screenshots
+
+
+## **📸 Dashboard Screenshots**
 
 ### 1. Mobile Sales Dashboard
 Overview: This dashboard provides a comprehensive overview of mobile sales performance. It helps analyze total sales, quantity sold, transactions, average selling price, brand performance, and customer preferences through interactive Power BI visualizations.
@@ -115,6 +117,16 @@ Sales growth analysis
 Previous year performance
 Business trend analysis
 ![Same Period Last Year](./Same%20Period%20Last%20Year.png)
+
+### **4. Wait Time Average**
+
+1. Wait Time Average
+
+Overview:
+ This dashboard provides an analysis of average waiting time, helping to understand waiting-time patterns and overall service performance through clear and interactive visualizations.
+
+![Wait Time Average](./Wait_Time_Average.png)
+
 
 Conclusion
 This project demonstrates practical skills in data cleaning, data analysis, DAX calculations, and interactive dashboard development using Microsoft Power BI.
