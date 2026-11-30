@@ -1,55 +1,125 @@
-Mobile Sales Analysis Dashboard 📱
+📊 Weather Data Analyst Dashboard
 
-Project Overview
+📌 Project Overview
 
-This project is an interactive Mobile Sales Analysis Dashboard developed using Microsoft Power BI. It provides insights into mobile sales performance, customer behavior, and sales trends through interactive visualizations.
+This project is an interactive Weather Data Analyst Dashboard developed using Microsoft Excel and Microsoft Power BI. It focuses on cleaning, preparing, analyzing, and visualizing weather data to identify meaningful trends and insights.
 
-Tools & Technologies
+🛠️ Tools & Technologies
 
-- Microsoft Power BI
 - Microsoft Excel
+- Microsoft Power BI
 - Power Query
-- DAX
+- Data Visualization
+- Data Analysis
 
-Project Features
+📊 Dashboard Features
 
-- Total Sales Analysis
-- Total Quantity Sold
-- Total Transactions
-- Average Selling Price
-- Monthly Sales Trends
-- City-wise Sales Analysis
-- Brand-wise Sales Performance
-- Payment Method Analysis
-- Customer Ratings Analysis
-- Interactive Slicers and Filters
+- Average Temperature Analysis
+- Maximum Temperature Analysis
+- Minimum Temperature Analysis
+- Average Humidity Analysis
+- Average Visibility Analysis
+- Average Wind Speed Analysis
+- Precipitation Analysis
+- Weather Condition Analysis
+- Temperature vs Humidity Analysis
+- Temperature Trend Analysis
+- Pressure Analysis
+- Wind Speed Analysis
+- Humidity Analysis
+- Year-Wise Filtering
+- Interactive Dashboard Visualizations
 
-Data Cleaning
+🧹 Data Cleaning
 
-- Removed duplicate records.
-- Handled missing values.
-- Formatted data columns.
-- Prepared data for visualization.
+- Identified and handled missing and blank values.
+- Checked and removed duplicate records where required.
+- Corrected inconsistent data formats.
+- Formatted date and numerical columns.
+- Organized and structured the weather dataset.
+- Prepared the cleaned data for analysis and visualization.
 
-Key Skills
+🔄 Data Preparation & Transformation
+
+The cleaned dataset was prepared for Power BI using Power Query.
+
+- Reviewed column names and data types.
+- Checked date and numerical formats.
+- Organized weather-related fields.
+- Transformed the dataset for dashboard development.
+
+📈 Key Analysis
+
+The dashboard provides insights into:
+
+- Temperature trends and variations.
+- Humidity patterns.
+- Wind speed analysis.
+- Visibility conditions.
+- Atmospheric pressure trends.
+- Precipitation patterns.
+- Weather conditions over time.
+- Year-wise weather analysis.
+
+🎯 Project Objective
+
+To clean, analyze, and visualize weather data and convert raw data into meaningful insights through an interactive Power BI dashboard.
+
+🔄 Data Analytics Workflow
+
+Raw Weather Dataset
+        ↓
+Data Cleaning using Excel
+        ↓
+Data Preparation
+        ↓
+Data Transformation using Power Query
+        ↓
+Power BI
+        ↓
+Dashboard Development
+        ↓
+Data Analysis & Visualization
+        ↓
+Meaningful Weather Insights
+
+🖼️ Dashboard Preview
+
+<img src="./Dashboard.png" alt="Weather Data Analyst Dashboard" width="100%">📂 Project Files
+
+- Dashboard.png – Dashboard screenshot
+- Weather Analysis Dashboard.pbix – Power BI dashboard file
+- README.md – Project documentation
+
+📚 Key Skills
 
 - Data Cleaning
 - Data Analysis
 - Data Visualization
-- DAX
-- Power BI Dashboard Development
+- Power Query
+- Microsoft Excel
+- Microsoft Power BI
+- Dashboard Development
+- KPI Analysis
+- Data Transformation
 
-Project Objective
+🚀 Future Improvements
 
-To analyze mobile sales data and identify sales trends, customer preferences, and business performance using an interactive Power BI dashboard.
+- Add monthly and seasonal weather analysis.
+- Add more interactive filters.
+- Add additional weather KPIs.
+- Improve dashboard design and user experience.
+- Add automated data refresh.
 
-Author
+👩‍💻 Author
+
+Himanshi Sharma
 
 Data Analyst Fresher
 
-Dashboard Screenshots
+⭐ Project Highlights
 
-This project includes the following Power BI dashboard reports:
+This project demonstrates practical experience in the complete data analytics workflow, from data cleaning and transformation to interactive dashboard development and visualization.
 ## Dashboard Screenshots
 
 ### 1. Mobile Sales Dashboard
