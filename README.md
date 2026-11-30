@@ -70,11 +70,7 @@ To clean, analyze, and visualize weather data and convert raw data into meaningf
 
 
 
-## 👩‍💻 Author
 
-**Himanshi Sharma**
-
-**Data Analyst Fresher**
 
 
 ## **📸 Dashboard Screenshots**
@@ -116,3 +112,10 @@ Key Highlights:
 - Growth analysis
 
 ![Same Period Last Year](./Same%20Period%20Last%20Year.png)
+
+
+## 👩‍💻 Author
+
+**Himanshi Sharma**
+
+**Data Analyst Fresher**
